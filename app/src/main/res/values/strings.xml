@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">澎湃旁路</string>
+    <string name="tile_name">旁路充电</string>
+    <string name="channel_name">旁路状态</string>
+
+    <string name="phase_off">正常充电</string>
+    <string name="phase_working">处理中</string>
+    <string name="phase_armed">等待生效</string>
+    <string name="phase_active">旁路中</string>
+    <string name="phase_limited">限流中</string>
+    <string name="phase_unverified">未确认</string>
+    <string name="phase_failed">没有生效</string>
+
+    <string name="enable">开启旁路</string>
+    <string name="restore">恢复充电</string>
+    <string name="battery_line">%1$d%% · %2$s · %3$s\n%4$.1f ℃ · %5$.2f V</string>
+    <string name="plugged">已接电源</string>
+    <string name="unplugged">未接电源</string>
+    <string name="current_ma">电池电流 %1$d mA</string>
+    <string name="current_raw">电池电流读数 %1$d</string>
+    <string name="current_unknown">读不到电流</string>
+
+    <string name="shizuku_not_running">Shizuku 没有运行。先在 Shizuku 里通过无线调试启动它。</string>
+    <string name="shizuku_no_permission">需要 Shizuku 授权才能控制充电。</string>
+    <string name="open_shizuku">打开 Shizuku</string>
+    <string name="grant">授权</string>
+    <string name="grant_manually">之前拒绝过授权，请在 Shizuku 的“已授权应用”里手动开启</string>
+    <string name="shizuku_missing">没有安装 Shizuku</string>
+
+    <string name="immediate">立即旁路</string>
+    <string name="target_now">在当前电量停止充电</string>
+    <string name="target_at">充到 %1$d%% 后停止充电</string>
+    <string name="restore_on_unplug">拔掉充电器后恢复正常充电</string>
+
+    <string name="allow_fake">低于 40% 也开启官方旁路</string>
+    <string name="allow_fake_help">系统规定电量到 40% 才能用官方旁路。打开后，在游戏里且电量为 10%–39% 时，本程序会让系统以为电量是 41%。\n\n这段时间状态栏的电量是假的，也不会有低电量提醒；真实电量请看本程序。离开游戏、拔线或程序退出后会自动恢复。\n\n如果显示的电量一直不变，重启手机即可恢复。</string>
+    <string name="allow_fake_ok">打开</string>
+    <string name="game_turbo_help">电量在 80% 以下时，官方旁路只对「游戏加速」里的应用有效。把要用的应用加进去，不是游戏也可以试。</string>
+    <string name="game_turbo">打开游戏加速</string>
+    <string name="game_turbo_missing">没有找到游戏加速，请在手机管家里打开</string>
+
+    <string name="probe">检测本机接口</string>
+    <string name="copy">复制</string>
+    <string name="failed">操作失败</string>
+    <string name="capture_start">查找官方旁路开关</string>
+    <string name="capture_finish">我已打开官方开关，比较差异</string>
+    <string name="capture_help">已记录当前设置。现在去系统里打开官方的旁路充电（通常在游戏工具箱里，或设置 → 省电与电池 → 充电功能 → 智能充电），再回到这里点“比较差异”。\n\n找到对应的设置项后，本程序就能直接控制它，不用再进游戏。</string>
+    <string name="capture_result">发生变化的设置</string>
+    <string name="capture_none">没有设置发生变化。这台手机的官方开关没有存成系统设置，无法用这个办法控制。</string>
+    <string name="capture_confirm">用它控制旁路？</string>
+    <string name="capture_confirm_text">%1$s\n\n开启旁路时写入右边的值，恢复时写回左边的值。只选名称和充电、旁路有关的项，选错会改动无关的系统设置。</string>
+    <string name="capture_use">使用</string>
+    <string name="value_absent">未设置</string>
+    <string name="custom_in_use">优先使用：%1$s</string>
+    <string name="clear">清除</string>
+</resources>
